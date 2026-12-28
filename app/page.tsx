@@ -124,7 +124,7 @@ export default function Page() {
               <ContactForm />
               <p className="flex gap-6 text-blue">
                 <a className="transition hover:-translate-y-1" href="https://github.com/Pelz00" target="blank">GitHub</a>
-                <a className="transition hover:-translate-y-1" href="linkedin.com/in/abdulqudus-adegbite-652975286" target="blank">LinkedIn</a>
+                <a className="transition hover:-translate-y-1" href="https://www.linkedin.com/in/abdulqudus-adegbite-652975286/" target="blank">LinkedIn</a>
               </p>
             </div>
           </section>
